@@ -1,0 +1,83 @@
+:root {
+  /* Primary Palette */
+  --color-bg-primary: #0a0a0c;
+  --color-bg-secondary: #12121a;
+  --color-bg-card: #1a1a24;
+  --color-bg-card-hover: #22222e;
+  --color-bg-overlay: rgba(10, 10, 12, 0.95);
+
+  /* Fire Tones */
+  --color-fire-gold: #d4a843;
+  --color-fire-orange: #c75b1a;
+  --color-fire-red: #8b2500;
+  --color-ember-glow: #f5c542;
+
+  /* Text */
+  --color-text-primary: #e8e0d0;
+  --color-text-secondary: #a09880;
+  --color-text-muted: #605848;
+  --color-text-link: var(--color-fire-gold);
+
+  /* Dimension Themes */
+  --theme-combat-left: #c75b1a;
+  --theme-combat-right: #4a6fa5;
+  --theme-exploration-left: #2d8a4e;
+  --theme-exploration-right: #8b6914;
+  --theme-faith-left: #d4a843;
+  --theme-faith-right: #6b3fa0;
+  --theme-social-left: #c9a227;
+  --theme-social-right: #4a4a5a;
+
+  /* Type-specific themes */
+  --theme-fire-gold: #d4a843;
+  --theme-abyss-purple: #6b3fa0;
+  --theme-sunlight-yellow: #c9a227;
+  --theme-steel-blue: #4a6fa5;
+  --theme-dark-gray: #4a4a5a;
+  --theme-dark-flame: #8b2500;
+  --theme-silver: #a0a0a0;
+  --theme-ash-gray: #605848;
+  --theme-magic-blue: #3a5a8c;
+  --theme-arcane: #7a5a8c;
+  --theme-forbidden-red: #8b2500;
+  --theme-holy-gold: #d4a843;
+  --theme-darkmoon-blue: #5a3a8c;
+  --theme-temple-gold: #c9a227;
+  --theme-ringed-city: #605848;
+
+  /* Typography */
+  --font-display: 'Cinzel', 'Noto Serif SC', serif;
+  --font-body: 'Noto Sans SC', 'Inter', sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+  --font-size-3xl: 3rem;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  --spacing-2xl: 4rem;
+
+  /* Borders */
+  --border-color: #2a2a3a;
+  --border-radius: 4px;
+  --border-width: 1px;
+
+  /* Shadows */
+  --shadow-ember: 0 0 20px rgba(212, 168, 67, 0.3);
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.4);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 300ms ease;
+  --transition-slow: 500ms ease;
+
+  /* Layout */
+  --max-width: 720px;
+}

@@ -1,0 +1,30 @@
+.quiz-page {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.quiz-content {
+  animation: fade-in var(--transition-slow) ease-out;
+}
+
+.quiz-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-lg);
+}
+
+.quiz-navigation .btn {
+  flex: 1;
+}
+
+.quiz-hint {
+  text-align: center;
+  margin-top: var(--spacing-lg);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.quiz-hint p {
+  margin: 0;
+}
